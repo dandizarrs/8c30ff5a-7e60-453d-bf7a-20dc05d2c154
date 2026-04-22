@@ -1,0 +1,4 @@
+1776837518s 1 https://dandiarchive.s3.amazonaws.com/zarr/8c30ff5a-7e60-453d-bf7a-20dc05d2c154/acquisition/vasculature_maps/vasmap_mp/.zarray?versionId=s4iJUd_2qOs9chB5089ml67qKMBTMQJA
+1776837518s 1 https://api.dandiarchive.org/api/zarr/8c30ff5a-7e60-453d-bf7a-20dc05d2c154/files?prefix=acquisition%2Fvasculature_maps%2Fvasmap_mp%2F.zarray&download=true
+1776837518s 1 https://dandiarchive.s3.amazonaws.com/zarr/8c30ff5a-7e60-453d-bf7a-20dc05d2c154/acquisition/vasculature_maps/vasmap_mp_rotated/.zarray?versionId=paBtZHN0N1Qw1WQOoKrGs6IyMVE_mECh
+1776837518s 1 https://api.dandiarchive.org/api/zarr/8c30ff5a-7e60-453d-bf7a-20dc05d2c154/files?prefix=acquisition%2Fvasculature_maps%2Fvasmap_mp_rotated%2F.zarray&download=true
